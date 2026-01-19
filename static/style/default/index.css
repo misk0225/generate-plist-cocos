@@ -1,0 +1,50 @@
+#app {
+    padding: 10px;
+    color: #bdbdbd;
+}
+
+.target-info {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    background-color: #252525;
+    border: 1px solid #444;
+    text-align: center;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.input-group label {
+    width: 120px;
+}
+
+.input-group input {
+    flex: 1;
+    background: #333;
+    border: 1px solid #555;
+    color: white;
+    padding: 4px;
+}
+
+.btn {
+    width: 100%;
+    padding: 8px;
+    background-color: #09f;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #007acc;
+}
